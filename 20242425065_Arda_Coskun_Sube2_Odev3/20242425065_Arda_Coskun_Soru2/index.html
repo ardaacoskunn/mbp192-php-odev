@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Alışveriş Sepeti</title>
+</head>
+<body>
+
+    <h2>Ürün Hesaplama Formu</h2>
+
+    <form action="sepet.php" method="POST">
+        
+        Ürün Adı: <br>
+        <input type="text" name="urun_adi" required> 
+        <br><br>
+
+        Birim Fiyatı(TL): <br>
+        <input type="number" name="urun_fiyati" step="0.01" required> 
+        <br><br>
+
+        Adet: <br>
+        <input type="number" name="urun_adedi" required> 
+        <br><br>
+
+        KDV Oranı(%): <br>
+        <input type="number" name="kdv_orani" min="20" value="20" required> 
+        <br><br>
+
+        İndirim Kodu: <br>
+        <input type="text" name="indirim_kodu" placeholder="İndirim kodu giriniz"> 
+        <br><br>
+
+        <input type="submit" name="hesapla_butonu" value="Hesapla">
+
+    </form>
+
+</body>
+</html>
